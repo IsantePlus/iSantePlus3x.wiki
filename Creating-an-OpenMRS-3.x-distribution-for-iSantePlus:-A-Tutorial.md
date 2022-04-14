@@ -1,5 +1,3 @@
-# Creating an OpenMRS 3.x distribution for iSantePlus: A Tutorial
-
 In this tutorial, we will:
 
  - build a 3.x distribution from scratch 
