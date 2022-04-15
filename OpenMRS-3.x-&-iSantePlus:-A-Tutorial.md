@@ -30,7 +30,7 @@ npx openmrs build --spa-path /isanteplus --api-url https://isanteplus.sedish-hai
 ```
 
 ```sh
-npx openmrs build --config-url config.json --importmap importmap.json
+npx openmrs build --config-path ./config.json --importmap importmap.json
 ```
 
 ### Create an Import Map using Interactive Tool
