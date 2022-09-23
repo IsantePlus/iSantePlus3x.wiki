@@ -25,12 +25,9 @@ cd iSantePlus3x
 ### Build App Shell
 This command uses the `openmrs` Node.js package that can be found here: https://www.npmjs.com/package/openmrs (published package) and https://github.com/openmrs/openmrs-esm-core/tree/master/packages/tooling/openmrs (code)
 
-```sh
-npx openmrs build --spa-path /isanteplus --api-url https://isanteplus.sedish-haiti.org/openmrs --config-url config.json --importmap importmap.json
-```
 
 ```sh
-npx openmrs build --config-path ./config.json --importmap importmap.json
+npx openmrs build --config-path ./config.json 
 ```
 
 ### Create an Import Map using Interactive Tool
